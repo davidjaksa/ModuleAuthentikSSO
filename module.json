@@ -1,0 +1,18 @@
+{
+  "developer": "David Jaksa and community contributors",
+  "moduleUniqueID": "ModuleAuthentikSSO",
+  "support_email": "",
+  "version": "1.0.5",
+  "min_pbx_version": "2026.2.118",
+  "module_type": "utility",
+  "wiki_links": {
+    "en": {
+      "https://github.com/davidjaksa/ModuleAuthentikSSO": "https://github.com/davidjaksa/ModuleAuthentikSSO#readme"
+    }
+  },
+  "release_settings": {
+    "publish_release": true,
+    "changelog_enabled": true,
+    "create_github_release": true
+  }
+}

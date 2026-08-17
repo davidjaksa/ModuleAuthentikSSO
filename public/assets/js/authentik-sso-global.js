@@ -1,0 +1,2 @@
+/* ModuleAuthentikSSO - GPL-3.0-or-later */
+(()=>{'use strict';const f='authentikSsoSuppressOnce',m=u=>{if(String(u||'').includes('/pbxcore/api/v3/auth:logout')||String(u||'').includes('/session/end'))sessionStorage.setItem(f,'1')};m(window.location.pathname);if(typeof window.fetch==='function'){const o=window.fetch.bind(window);window.fetch=(i,n)=>(m(typeof i==='string'?i:i?.url),o(i,n))}document.addEventListener('click',e=>m(e.target?.closest?.('a')?.href),true);if(window.jQuery)window.jQuery(document).ajaxSend((_e,_x,s)=>m(s?.url))})();

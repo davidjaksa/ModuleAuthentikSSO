@@ -1,0 +1,28 @@
+{
+  "name": "davidjaksa/module-authentik-sso",
+  "description": "Authentik OpenID Connect login for MikoPBX",
+  "type": "application",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/davidjaksa/ModuleAuthentikSSO",
+  "support": {
+    "issues": "https://github.com/davidjaksa/ModuleAuthentikSSO/issues",
+    "source": "https://github.com/davidjaksa/ModuleAuthentikSSO"
+  },
+  "require": {
+    "php": "^8.4",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-openssl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Modules\\ModuleAuthentikSSO\\": "/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "platform": {
+      "php": "8.4.0"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'authentik_sso_BackToList' => 'Back to list',
+    'mo_ModuleModuleAuthentikSSO' => 'Authentik SSO',
+    'BreadcrumbModuleAuthentikSSO' => 'Authentik SSO',
+    'SubHeaderModuleAuthentikSSO' => 'OpenID Connect administrator login',
+    'authentik_sso_Enable' => 'Enable automatic Authentik login',
+    'authentik_sso_Issuer' => 'Authentik issuer',
+    'authentik_sso_ClientId' => 'Client ID',
+    'authentik_sso_ClientSecret' => 'Client secret',
+    'authentik_sso_SecretHint' => 'The saved value is encrypted and never displayed again.',
+    'authentik_sso_RequiredGroup' => 'Required Authentik group',
+    'authentik_sso_CanonicalUrl' => 'Canonical PBX URL',
+    'authentik_sso_SessionHours' => 'Maximum session length (hours)',
+    'authentik_sso_AuthentikSetup' => 'Authentik provider values',
+    'authentik_sso_Callback' => 'Strict redirect URI',
+    'authentik_sso_LocalLogin' => 'Emergency local login',
+    'authentik_sso_BackchannelLogout' => 'Back-channel logout URI',
+    'authentik_sso_TestDiscovery' => 'Test discovery and signing keys',
+    'authentik_sso_TestSuccess' => 'Authentik discovery and signing keys are available.',
+    'authentik_sso_TestFailed' => 'Authentik discovery test failed.',
+    'authentik_sso_InvalidSettings' => 'Enter valid HTTPS URLs, client ID, group and a session length from 1 to 24 hours.',
+    'authentik_sso_SecretRequired' => 'A client secret is required before automatic SSO can be enabled.',
+];
